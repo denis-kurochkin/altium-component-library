@@ -4,27 +4,38 @@ Personal Altium Designer component library used in open hardware projects.
 
 ## License
 
-This project is licensed under the CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0).
+Original materials created by the repository author are licensed
+under the CERN Open Hardware Licence Version 2 – Permissive
+(CERN-OHL-P-2.0). See [LICENSE.txt](LICENSE.txt).
 
-See the LICENSE.txt file for details.
+Third-party assets, including 3D models embedded in Altium library
+files, retain their original licenses and notices.
+See [ASSET_NOTICES.md](ASSET_NOTICES.md) for details.
 
 ## Contents
 
 - Schematic symbols
 - PCB footprints
-- 3D models
-- Integrated libraries
+- Embedded 3D models
+- Database library
+
+The database library is located in `core_components/`.
 
 ## Usage
 
-Clone this repository and add the library files to Altium Designer.
+Clone or download this repository, preserving its directory structure.
+
+Add `core_components/core_components.DbLib` to the available
+libraries in Altium Designer and verify the database connection.
+
+Keep `core_components.xlsx` and the `sch/` and `pcb/` directories
+together with the `.DbLib` file.
 
 ## Library Rules
 
 - Footprints are created according to manufacturer datasheets.
 - Pin numbering follows the original component datasheet.
 - 3D models are used when available.
-- Each component should include a datasheet link where possible.
 
 ## Disclaimer
 
