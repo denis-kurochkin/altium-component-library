@@ -17,6 +17,7 @@ See [ASSET_NOTICES.md](ASSET_NOTICES.md) for details.
 - Schematic symbols
 - PCB footprints
 - Embedded 3D models
+- Integrated libraries
 - Database library
 
 The database library is located in `core_components/`.
@@ -30,6 +31,10 @@ libraries in Altium Designer and verify the database connection.
 
 Keep `core_components.xlsx` and the `sch/` and `pcb/` directories
 together with the `.DbLib` file.
+
+Install the required `.IntLib` files in Altium Designer.
+Their `.LibPkg`, `.SchLib`, and `.PcbLib` sources are included
+alongside each integrated library.
 
 ## Library Rules
 
