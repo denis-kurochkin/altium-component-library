@@ -19,6 +19,13 @@ Original notices included in the model files are preserved.
 
 | Model and source | Copyright | Modifications | Used in |
 |---|---|---|---|
+| [SW_SPST_B3U-1000P.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_SPST_B3U-1000P.step) | Copyright (C) 2025, KiCAD | None | switches/pushbuttons/pushbuttons.PcbLib — B3U-1000PM |
+| [SW_SPST_B3U-3100P.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_SPST_B3U-3100P.step) | Copyright (C) 2025, KiCAD | None | switches/pushbuttons/pushbuttons.PcbLib — B3U-3100PM |
+| [SW_SPST_EVQP7C.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_SMD.3dshapes/SW_SPST_EVQP7C.step) | Copyright (C) 2025, KiCAD | None | switches/pushbuttons/pushbuttons.PcbLib — KLS7-TS5401 |
+| [SW_PUSH-12mm_Wuerth-430476085716.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_THT.3dshapes/SW_PUSH-12mm_Wuerth-430476085716.step) | Copyright (C) 2025, KiCAD | None | switches/pushbuttons/pushbuttons.PcbLib — KLS7-TS1204-H1 |
+| [SW_Tactile_SPST_Angled_PTS645Vx31-2LFS.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_THT.3dshapes/SW_Tactile_SPST_Angled_PTS645Vx31-2LFS.step) | Not specified in STEP file | None | switches/pushbuttons/pushbuttons.PcbLib — KLS7-TS6606-4.3-180 |
+| [SW_Tactile_SPST_Angled_PTS645Vx39-2LFS.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_THT.3dshapes/SW_Tactile_SPST_Angled_PTS645Vx39-2LFS.step) | Not specified in STEP file | None | switches/pushbuttons/pushbuttons.PcbLib — KLS7-TS6606-5.0-180 |
+| [SW_Tactile_SPST_Angled_PTS645Vx58-2LFS.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Button_Switch_THT.3dshapes/SW_Tactile_SPST_Angled_PTS645Vx58-2LFS.step) | Not specified in STEP file | None | switches/pushbuttons/pushbuttons.PcbLib — KLS7-TS6606-7.0-180 |
 | [C_0402_1005Metric.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0402_1005Metric.step) | Copyright (C) 2017, kicad StepUp | None | core_components/pcb/capacitors.PcbLib — C0402A, C0402B, C0402C |
 | [C_0603_1608Metric.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step) | Copyright (C) 2017, kicad StepUp | None | core_components/pcb/capacitors.PcbLib — C0603A, C0603B, C0603C |
 | [C_0805_2012Metric.step](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step) | Copyright (C) 2017, kicad StepUp | None | core_components/pcb/capacitors.PcbLib — C0805A, C0805B, C0805C |
